@@ -1,0 +1,10 @@
+# PyCharm 配置
+.idea/
+
+# Python 虚拟环境
+venv/
+env/
+
+# Python 编译缓存
+__pycache__/
+*.pyc
